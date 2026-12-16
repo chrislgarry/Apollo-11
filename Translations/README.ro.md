@@ -35,7 +35,7 @@
 [Українська][UK],
 [العربية][AR],
 [فارسی][FA],
-[नेपाली भाषा][NE]
+[नेपाली भाषा][NE],
 [हिंदी][HI_IN],
 [অসমীয়া][AS_IN],
 [বাংলা][BD_BN],
@@ -84,48 +84,48 @@
 [ZH_CN]:README.zh_cn.md
 [ZH_TW]:README.zh_tw.md
 
-Codul sursă original al computerului de orientare Apollo 11 (AGC) pentru modulul de comandă (Comanche055) și modulul lunar (Luminary099). Digitalizat de persoanele de la [Virtual AGC][3] și [MIT Museum][4]. Scopul este de a avea un repo pentru codul sursă original Apollo 11. Prin urmare, PR-urile sunt bine venite pentru orice problemă identificată între transcrierile din acest repository și scanările originale pentru [Luminary 099][5] și [Comanche 055][6], precum și pentru alte fișiere pe care aș fi putut să le uit.
+Codul sursă original al computerului de ghidare Apollo 11 (AGC) pentru modulul de comandă (Comanche055) și modulul lunar (Luminary099). Digitalizat de cei de la [Virtual AGC][3] și [MIT Museum][4]. Scopul acestui repository este să păstreze codul sursă original Apollo 11. Pull request-urile sunt binevenite pentru orice diferență observată între transcrierile din acest repository și scanările originale pentru [Luminary 099][5] și [Comanche 055][6], precum și pentru eventualele fișiere omise.
 
 ## Contribuire
 
-Citiți [CONTRIBUTING.md][7] înainte de a deschide un pull request.
+Citește [CONTRIBUTING.md][7] înainte de a deschide un pull request.
 
 ## Compilare
 
-Dacă sunteți interesat de compilarea codului sursă original vizitați [Virtual AGC][8].
+Dacă sunteți interesat de compilarea codului sursă original, vizitați [Virtual AGC][8].
 
 ## Credite
 
 &nbsp;       | &nbsp;
 :----------- | :-----
 Copyright    | Domeniu public
-Comanche055  | Parte din codul sursă pentru Colossus 2A, modulul de comanda (CM) pentru computerul de orientare (AGC) pentru Apollo 11<br>`Assemble revision 055 of AGC program Comanche by NASA`<br>`2021113-051. 10:28 APR. 1, 1969`
-Luminary099  | Parte din codul sursă pentru Luminary 1A, modulul lunar (LM) pentru computerul de orientare (AGC) pentru Apollo 11<br>`Assemble revision 001 of AGC program LMY99 by NASA`<br>`2021112-061. 16:27 JUL. 14, 1969`
+Comanche055  | Parte din codul sursă pentru Colossus 2A, modulul de comandă (CM) al computerului de ghidare (AGC) pentru Apollo 11<br>`Assemble revision 055 of AGC program Comanche by NASA`<br>`2021113-051. 10:28 APR. 1, 1969`
+Luminary099  | Parte din codul sursă pentru Luminary 1A, modulul lunar (LM) al computerului de ghidare (AGC) pentru Apollo 11<br>`Assemble revision 001 of AGC program LMY99 by NASA`<br>`2021112-061. 16:27 JUL. 14, 1969`
 Assembler    | yaYUL
 Contact      | Ron Burkey <info@sandroid.org>
 Website      | www.ibiblio.org/apollo
-Digitalizare | Acest cod sursă a fost transcris sau adaptat altfel din imagini digitalizate ale unei hârtii tipărite de la MIT Museum. Digitizarea a fost realizată de Paul Fjeld și a fost organizată de către Deborah Douglas de la MIT Museum. Multe mulțumiri amândurora.
+Digitalizare | Acest cod sursă a fost transcris sau adaptat altfel din imagini scanate ale unor listări pe hârtie de la MIT Museum. Digitizarea a fost realizată de Paul Fjeld și a fost coordonată de Deborah Douglas de la MIT Museum. Mulțumiri ambilor.
 
 ### Contract și Aprobări
 
 *Derivat din [CONTRACT_AND_APPROVALS.agc]*
 
-Acest program AGC va fi denumit, de asemenea, Colossus 2A.
+Acest program AGC este denumit și Colossus 2A.
 
-Acest program este destinat utilizării în CM (modulul de comandă) așa cum este specificat în raportul `R-577`. Acest program a fost dezvoltat ca parte a proiectului DSR `55-23870`, sponsorizat de Manned Spacecraft Center of The National Aeronautics and Space Administration prin contractul `NAS 9-4065` semnat de Instrumentation Laboratory, Massachusetts Institute of Technology, Cambridge, Mass.
+Programul este destinat utilizării în CM (modulul de comandă), conform specificațiilor din raportul `R-577`, și a fost dezvoltat în cadrul proiectului DSR `55-23870`, sponsorizat de Manned Spacecraft Center al National Aeronautics and Space Administration prin contractul `NAS 9-4065`, încheiat cu Instrumentation Laboratory, Massachusetts Institute of Technology, Cambridge, Mass.
 
-Trimis de            | Rol | Data
-:------------------- | :-- | :---
-Margaret H. Hamilton | Colossus Programming Leader<br>Apollo Guidance and Navigation | 28 Mar 69
+Întocmit de            | Rol | Data
+:--------------------  | :-- | :---
+Margaret H. Hamilton   | Colossus Programming Leader<br>Apollo Guidance and Navigation | 28 martie 1969
 
 Aprobat de        | Rol | Data
 :---------------- | :-- | :---
-Daniel J. Lickly  | Director, Mission Program Development<br>Apollo Guidance and Navigation Program | 28 Mar 69
-Fred H. Martin    | Colossus Project Manager<br>Apollo Guidance and Navigation Program | 28 Mar 69
-Norman E. Sears   | Director, Mission Development<br>Apollo Guidance and Navigation Program | 28 Mar 69
-Richard H. Battin | Director, Mission Development<br>Apollo Guidance and Navigation Program | 28 Mar 69
-David G. Hoag     | Director<br>Apollo Guidance and Navigation Program | 28 Mar 69
-Ralph R. Ragan    | Deputy Director<br>Instrumentation Laboratory | 28 Mar 69
+Daniel J. Lickly  | Director, Mission Program Development<br>Apollo Guidance and Navigation Program | 28 martie 1969
+Fred H. Martin    | Colossus Project Manager<br>Apollo Guidance and Navigation Program | 28 martie 1969
+Norman E. Sears   | Director, Mission Development<br>Apollo Guidance and Navigation Program | 28 martie 1969
+Richard H. Battin | Director, Mission Development<br>Apollo Guidance and Navigation Program | 28 martie 1969
+David G. Hoag     | Director<br>Apollo Guidance and Navigation Program | 28 martie 1969
+Ralph R. Ragan    | Deputy Director<br>Instrumentation Laboratory | 28 martie 1969
 
 [CONTRACT_AND_APPROVALS.agc]:https://github.com/chrislgarry/Apollo-11/blob/master/Comanche055/CONTRACT_AND_APPROVALS.agc
 [1]:https://flat.badgen.net/badge/NASA/Mission%20Overview/0B3D91
