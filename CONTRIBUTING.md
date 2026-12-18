@@ -3,8 +3,7 @@
 🌐
 [Azerbaijani][AZ],
 [bahasa Indonesia][ID],
-[Basa Jawa][JV],
-[Català][CA]،
+[Català][CA],
 [Čeština][CZ],
 [Dansk][DA],
 [Deutsch][DE],
@@ -13,7 +12,6 @@
 [Français][FR],
 [Galego][GL],
 [Italiano][IT],
-[Kurdi][KU],
 [Kurdî][KU],
 [Lietuvių][LT],
 [Mongolia][MN],
@@ -22,10 +20,10 @@
 [Polski][PL],
 [Português][PT_BR],
 [Svenska][SV],
-[tiếng Việt][VI],
+[Tiếng Việt][VI],
 [Türkçe][TR],
 [Ελληνικά][GR],
-[Українська][UK]،
+[Українська][UK],
 [العربية][AR],
 [हिन्दी][HI_IN],
 [한국어][KO_KR],
